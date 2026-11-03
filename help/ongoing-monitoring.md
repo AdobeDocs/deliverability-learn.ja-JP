@@ -68,4 +68,4 @@ ht-degree: 41%
 
 ## その他のリソース
 
-* [このセクション ](/help/additional-resources/troubleshooting.md)で、配信品質の問題に対処する方法について説明します。
+* [このセクション &#x200B;](/help/additional-resources/troubleshooting.md)で、配信品質の問題に対処する方法について説明します。

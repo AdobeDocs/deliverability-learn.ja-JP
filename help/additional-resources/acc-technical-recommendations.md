@@ -84,7 +84,7 @@ Adobe Campaign は、IP アドレスに対してリバース DNS が提供され
 
 >[!NOTE]
 >
->[この外部ツール ](https://mxtoolbox.com/SuperTool.aspx)を使用して、ドメインの設定を検証できます。
+>[この外部ツール &#x200B;](https://mxtoolbox.com/SuperTool.aspx)を使用して、ドメインの設定を検証できます。
 
 ### MX ルール {#mx-rules}
 
@@ -131,7 +131,7 @@ SPF レコードを定義するための推奨事項：
 
 >[!NOTE]
 >
->SPFの詳細については、[このセクション ](/help/additional-resources/authentication.md#spf)を参照してください。
+>SPFの詳細については、[このセクション &#x200B;](/help/additional-resources/authentication.md#spf)を参照してください。
 
 ## 認証
 

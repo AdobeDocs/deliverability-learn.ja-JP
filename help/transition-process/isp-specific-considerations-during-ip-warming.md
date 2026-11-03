@@ -36,7 +36,7 @@ ht-degree: 17%
 
 ISPには様々なルールがあり、トラフィックの解釈方法も異なります。 例えば、Gmailは、他のすべてのレピュテーション指標に加えて、エンゲージメント（開封数とクリック数）を厳密に評価するため、最も洗練されたISPの1つです。 Gmailに対応するためには、初期段階から最もエンゲージメントの高い顧客のみをターゲティングするようにカスタマイズされたプランが必要です。 他のISPにおいても、同様の対応が必要になる場合があります。 具体的なプランについては、Adobeの配信品質コンサルタントにお問い合わせください。
 
-次の選択したプロバイダーのグループ間の重要な違いについて詳しくは、[ インターネットサービスプロバイダーの詳細](/help/internet-service-provider-specifics/overview.md)の節を参照してください。
+次の選択したプロバイダーのグループ間の重要な違いについて詳しくは、[&#x200B; インターネットサービスプロバイダーの詳細](/help/internet-service-provider-specifics/overview.md)の節を参照してください。
 
 * [Gmail](/help/internet-service-provider-specifics/gmail.md)
 * [Microsoft（Hotmail、Outlook、Windows Live など）](/help/internet-service-provider-specifics/microsoft.md)

@@ -51,7 +51,7 @@ BIMIは、配信品質やレピュテーションを直接向上させるわけ�
 
 ## ではその企業文化とはどのようなものでしょうか？
 
-様々なプロバイダーの実装の例と、どのプロバイダーがロゴを表示するかに関する詳細は、[BIMI グループのページ ](https://bimigroup.org/where-is-my-bimi-logo-displayed/){target="_blank"}で確認できます。
+様々なプロバイダーの実装の例と、どのプロバイダーがロゴを表示するかに関する詳細は、[BIMI グループのページ &#x200B;](https://bimigroup.org/where-is-my-bimi-logo-displayed/){target="_blank"}で確認できます。
 
 ## BIMI グループとは？
 
@@ -94,7 +94,7 @@ DMARCは、[認証](../additional-resources/authentication.md)に失敗した電
 
 ### ブランドロゴの作成 {#create-brand-logo}
 
-ロゴの作成は、要件に従って100%にする必要があります。 常に[BIMI グループのガイドライン ](https://bimigroup.org/creating-bimi-svg-logo-files/){target="_blank"}を参照してください。
+ロゴの作成は、要件に従って100%にする必要があります。 常に[BIMI グループのガイドライン &#x200B;](https://bimigroup.org/creating-bimi-svg-logo-files/){target="_blank"}を参照してください。
 
 コンテンツ配信ネットワーク （CDN）が使用される場合、メールボックスプロバイダーがロゴを取得できないような保護（ボット保護など）を無効にする必要がある場合は、ロゴを安全な場所（HTTPS）に保存する必要があります。
 
@@ -133,7 +133,7 @@ VMCの労力や費用を費やしても、この部分を取り除くことは�
 
 ## ヒントとテクニック
 
-* BIMI Groupは、BIMIの便利な検証ツールを提供しています。 すべての設定が完了しているか、ロゴが準拠しているかどうかを確認する場合は、[このリンク ](https://bimigroup.org/bimi-generator/){target="_blank"}に移動します。 後者の場合は、「**[!UICONTROL BIMI]**&#x200B;を生成」をクリックし、正しいロゴ URLを含むプレースホルダードメインを入力します。 インスペクターは、ロゴがコンプライアンスに準拠しているかどうかを確認します。
+* BIMI Groupは、BIMIの便利な検証ツールを提供しています。 すべての設定が完了しているか、ロゴが準拠しているかどうかを確認する場合は、[このリンク &#x200B;](https://bimigroup.org/bimi-generator/){target="_blank"}に移動します。 後者の場合は、「**[!UICONTROL BIMI]**&#x200B;を生成」をクリックし、正しいロゴ URLを含むプレースホルダードメインを入力します。 インスペクターは、ロゴがコンプライアンスに準拠しているかどうかを確認します。
 
 * VMCなしで安全に始めることができます。BIMI レコードにVMC URLが含まれていない場合は評判に害はありませんが、ロゴは既にYahooで表示できます。
 
