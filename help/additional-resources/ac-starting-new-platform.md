@@ -95,6 +95,6 @@ ISP は、当然ながら、メールを送信するのに使用したことが�
 
 **Adobe Campaign Standard**
 
-* [強制隔離による配信の最適化](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html#optimizing-your-delivery-through-quarantines)
+* [強制隔離による配信の最適化](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html?lang=ja#optimizing-your-delivery-through-quarantines)
 * [プラットフォーム全体で強制隔離されたアドレスを特定](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html?lang=ja)
 * [配信のモニタリング](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/monitoring-a-delivery.html?lang=ja)

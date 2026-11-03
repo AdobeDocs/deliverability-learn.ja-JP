@@ -63,7 +63,7 @@ ht-degree: 41%
 **Adobe Campaign Standard**
 
 * [配信のモニタリング](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/monitoring-a-delivery.html?lang=ja)
-* [配信の概要](https://experienceleague.adobe.com/docs/campaign-standard/using/reporting/list-of-reports/delivery-summary.html)
+* [配信の概要](https://experienceleague.adobe.com/docs/campaign-standard/using/reporting/list-of-reports/delivery-summary.html?lang=ja)
 * [配信品質のモニタリング](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/managing-deliverability/monitor-deliverability.html?lang=ja#testing-and-sending)
 
 ## その他のリソース

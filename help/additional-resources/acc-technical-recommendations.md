@@ -94,7 +94,7 @@ MX（Mail eXchanger）ルールは、送信サーバーと受信サーバーの�
 
 >[!NOTE]
 >
->Adobe Campaign ClassicでのMX管理について詳しくは、[この節](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/email-deliverability.html#mx-configuration)を参照してください。
+>Adobe Campaign ClassicでのMX管理について詳しくは、[この節](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/email-deliverability.html?lang=ja#mx-configuration)を参照してください。
 
 ### TLS {#tls}
 
@@ -254,7 +254,7 @@ Campaignに&#x200B;**&quot;mailto&quot; List-Unsubscribe**&#x200B;を実装す�
 
 ルールには、コマンドラインを生成するスクリプトが含まれている必要があり、このスクリプトをメールヘッダーに組み込む必要があります。
 
-Adobe Campaign v7/v8でタイポロジルールを作成する方法については、[この節](https://experienceleague.adobe.com/docs/campaign-classic/using/orchestrating-campaigns/campaign-optimization/about-campaign-typologies.html#typology-rules)を参照してください。
+Adobe Campaign v7/v8でタイポロジルールを作成する方法については、[この節](https://experienceleague.adobe.com/docs/campaign-classic/using/orchestrating-campaigns/campaign-optimization/about-campaign-typologies.html?lang=ja#typology-rules)を参照してください。
 
 >[!NOTE]
 >

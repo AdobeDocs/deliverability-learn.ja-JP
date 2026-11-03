@@ -125,7 +125,7 @@ DMARC レコードには、DMARC タグと呼ばれる複数のコンポーネ�
 
 >[!NOTE]
 >
->Campaign インスタンスがAWSでホストされている場合は、Campaign コントロールパネルを使用してサブドメインにDMARCを実装できます。 [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/txt-records/dmarc.html)を使用してDMARC レコードを実装する方法を説明します。
+>Campaign インスタンスがAWSでホストされている場合は、Campaign コントロールパネルを使用してサブドメインにDMARCを実装できます。 [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/txt-records/dmarc.html?lang=ja)を使用してDMARC レコードを実装する方法を説明します。
 
 DMARCのエラーの一般的な理由は、「From」と「Errors-To」または「Return-Path」のアドレスの間の不整合です。 これを回避するには、DMARCを設定する際に、配信テンプレートで「送信元」と「エラー先」のアドレス設定を再確認することをお勧めします。
 
