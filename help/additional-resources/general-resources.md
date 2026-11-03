@@ -8,12 +8,12 @@ team: ACS
 exl-id: 75538ef8-8e4b-4940-8d11-42ebd7c65e93
 TQID: https://experienceleague.adobe.com/IuB4Kumadr0JFhMkqgqNYFISZbiQcrDGB-bvlk-6oT4
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: c5f60233-d5ea-4453-a799-0ad258b4d399
     internal-label: Database
@@ -30,13 +30,11 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 124
+source-wordcount: '124'
 ht-degree: 33%
-
 ---
-
 # その他のリソース – 概要
 
 ## 最新情報
@@ -49,7 +47,7 @@ ht-degree: 33%
 
 このセクションでは、特定の推奨事項やベストプラクティス、その他のツール、トラブルシューティング手順など、配信品質に関するその他のリソースを紹介します。
 
-* [スパムトラップに関するすべて](../../help/additional-resources/all-about-spam-traps.md)
+* [スパムトラップのすべて](../../help/additional-resources/all-about-spam-traps.md)
 * [IP ウォーミングによる電子メールの評判の向上](../../help/additional-resources/increase-reputation-with-ip-warming.md)
 * [認証](../../help/additional-resources/authentication.md)
 * [重複](../../help/additional-resources/duplicates.md)
@@ -71,4 +69,4 @@ ht-degree: 33%
 * [ドメイン名の設定](../../help/additional-resources/ac-domain-name-setup.md)
 * [CSRとSSL証明書の要求プロセス](../../help/additional-resources/ac-ssl-certificate-request.md)
 * [新しいプラットフォームの開始](../../help/additional-resources/ac-starting-new-platform.md)
-* [Campaign Classic - 技術的なレコメンデーション](../../help/additional-resources/acc-technical-recommendations.md)
+* [Campaign Classic - 技術的な推奨事項](../../help/additional-resources/acc-technical-recommendations.md)

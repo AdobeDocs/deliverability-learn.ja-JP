@@ -8,12 +8,12 @@ team: ACS
 exl-id: 30118706-d4c0-4bd8-8c9b-50c26b8374ef
 TQID: https://experienceleague.adobe.com/XbAU6Y0r4Ed8W7t71MMNV02jdp2-og04-v-n2lT5m-4
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -38,13 +38,11 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 973
+source-wordcount: '973'
 ht-degree: 49%
-
 ---
-
 # 再エンゲージメントのベストプラクティス {#re-engagement}
 
 配信品質を導入する際のベストプラクティスのいくつかは、健全な顧客基盤を維持し、リエンゲージメント（または「ウィンバック」）戦略を通じて配信品質を向上させることにあります。
@@ -54,11 +52,11 @@ ht-degree: 49%
 
 >[!NOTE]
 >
->再エンゲージメントキャンペーン戦略とアドビの配信品質サービスについて詳しくは、担当の配信品質コンサルタントまたはアドビの販売代理店までお問い合わせください。
+>再エンゲージメントキャンペーン戦略とアドビの配信品質サービスについて詳しくは、担当の配信品質コンサルタントまたはアドビセールスの担当者までお問い合わせください。
 
 ## ISPは、非エンゲージメントアクティビティをどのように表示しますか？ {#how-do-isps-view-non-engagement-activity-}
 
-長年の間、ISP は、ユーザーからのエンゲージメントフィードバック指標を使用して、メッセージを配置する場所やメッセージを配信するかどうかを決定してきました。 ユーザー[&#x200B; エンゲージメント &#x200B;](/help/engagement.md)は、肯定的なフィードバックと否定的なフィードバックの両方で構成され、ISPは両方を常に監視します。 エンゲージメントがないことは、おそらく、否定的なエンゲージメントの主な一因となります。 配信品質の観点では、エンゲージメントを見せないユーザーに変わることなくキャンペーンを送信し続けると、IP アドレスとドメインのレピュテーションが全体的に低下するおそれもあります。
+長年の間、ISP は、ユーザーからのエンゲージメントフィードバック指標を使用して、メッセージを配置する場所やメッセージを配信するかどうかを決定してきました。 ユーザー[ エンゲージメント ](/help/engagement.md)は、肯定的なフィードバックと否定的なフィードバックの両方で構成され、ISPは両方を常に監視します。 エンゲージメントがないことは、おそらく、否定的なエンゲージメントの主な一因となります。 配信品質の観点では、エンゲージメントを見せないユーザーに変わることなくキャンペーンを送信し続けると、IP アドレスとドメインのレピュテーションが全体的に低下するおそれもあります。
 
 Gmail、Microsoft®OATHなどのISPは、エンゲージメントしていない電子メールを望ましくない電子メールと見なし、迷惑メールフォルダーにメッセージをリダイレクトします。 また、これらの購読者はメールアカウントを所有しなくなり、これは「リサイクルされた」スパムトラップとして使用できます。 これは、アドレスがしばらく無効であり、すべてのメッセージが拒否されることを意味します。 購読者管理システムが「ハードバウンス」アドレスを削除しない場合、メール配信のトラップに移動する可能性が高くなり、重大な配信の問題につながる可能性があります。
 
@@ -81,8 +79,8 @@ Return Path の調査によれば、再エンゲージメントキャンペー�
 
 ### フェーズ 2 {#phase-2}
 
-* セグメントを定義したら、次の手順では、識別された指標に従って、購読者のニーズを満たす再エンゲージメントキャンペーンを作成します。 件名を作成することで、購読者の興味を高めることができます。 Return Path の調査によると、件名およびコンテンツで「戻ってきてほしい」よりも「寂しく思っていた」ということを伝えると、応答率が向上します。
-* 再エンゲージメントのためにメールでインセンティブを提供することもできます。 ディスカウント付きのオファーを検討している場合、パーセントではなく金額を提示することをお勧めします。 Return Pathでは、レスポンス率が高くなるため、この方法を採用することも提案しています。 最後に、A/B スプリットテストを実施して、レスポンスと成功率を確認することも有効な選択肢です。
+* セグメントを定義したら、次の手順では、識別されたメトリクスに従って、購読者のニーズを満たす再エンゲージメントキャンペーンを作成します。 件名を作成することで、購読者の興味を高めることができます。 Return Path の調査によると、件名およびコンテンツで「寂しく思っていた」と伝えると、「戻ってきてほしい」と伝える場合よりも応答率が向上します。
+* メールへの再エンゲージメントを促すために、インセンティブを提供することもできます。 ディスカウント付きのオファーを検討している場合、パーセントではなく金額を提示することをお勧めします。 Return Pathでは、レスポンス率が高くなるため、この方法を採用することも提案しています。 最後に、A/B スプリットテストを実施して、レスポンスと成功率を確認することも有効な選択肢です。
 
 ### フェーズ 3 {#phase-3}
 
@@ -108,7 +106,7 @@ Return Path の調査によれば、再エンゲージメントキャンペー�
 **Adobe Campaign**
 
 * [Campaign Classicのトラッキングログ](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/monitoring-deliveries/delivery-dashboard.html#tracking-logs)
-* [Campaign Standardのトラッキングログ](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/sending-and-tracking-messages/tracking-messages.html?lang=ja#tracking-logs)
+* [Campaign Standardのトラッキングログ](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/sending-and-tracking-messages/tracking-messages.html#tracking-logs)
 
 **Adobe カスタマージャーニー管理**
 

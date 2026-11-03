@@ -8,12 +8,12 @@ team: ACS
 exl-id: f89dbb38-a8d4-4294-b017-6fed72591593
 TQID: https://experienceleague.adobe.com/7KlDe-wQmAih6L4bl4xrw-lVS35-wNzyyxneyFbSo0A
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b0bb9048-d951-48d8-8232-45cf248a7e27
     internal-label: Forms
@@ -29,13 +29,11 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 413
+source-wordcount: '413'
 ht-degree: 60%
-
 ---
-
 # 重複 {#duplicates}
 
 重複したメールアドレスがあると、以下のような複数の結果を招く可能性があります。
@@ -52,7 +50,7 @@ ht-degree: 60%
 * リストまたは他のデータベースからの自動インポートは、プロファイルを管理する際に考慮する要素です。 プロファイルを削除したり別のパーティションに移動したりすると何が起こるでしょうか。 発注書が配置された場合など、自動読み込みによって、最初のパーティションで再作成される場合があります。
 * 異なるフォルダーへのプロファイルの格納は、パーティションではなくビューを使用して実行できます。 この方法では、表示および管理のための適切な権限が有効なまま、プロファイルは同じ物理パーティションにあります。
 
-同様に、異なるパーティション間での重複が正常である場合があります。 例えば、サードパーティや会社の別の組織に送信する場合、同じ人物が異なる理由で受信者になるのは、理にかなっています。 しかし、同じパーディション内の重複が正常であることはまれです。
+同様に、異なるパーティション間での重複が正常である場合があります。 例えば、サードパーティや会社の別の組織に送信する場合、同じ人物が異なる理由で受信者になるのは、理にかなっています。 しかし、同一パーティション内の重複が正常であることはまれです。
 
 ## 製品固有のリソース
 
@@ -60,9 +58,9 @@ ht-degree: 60%
 
 **Adobe Campaign Classic**
 
-* [重複排除アクティビティ](https://experienceleague.adobe.com/docs/campaign-classic/using/automating-with-workflows/targeting-activities/deduplication.html?lang=ja)
+* [重複排除アクティビティ](https://experienceleague.adobe.com/docs/campaign-classic/using/automating-with-workflows/targeting-activities/deduplication.html)
 * [重複排除アクティビティの結合機能の使用](https://experienceleague.adobe.com/docs/campaign-classic/using/automating-with-workflows/use-cases/data-management/deduplication-merge.html?lang=ja)
 
 **Adobe Campaign Standard**
 
-* [インポートされたファイルからのデータの重複排除](https://experienceleague.adobe.com/docs/campaign-standard/using/managing-processes-and-data/workflow-use-case/data-management/deduplicating-data-imported-file.html?lang=ja)
+* [インポートされたファイルからのデータの重複排除](https://experienceleague.adobe.com/docs/campaign-standard/using/managing-processes-and-data/workflow-use-case/data-management/deduplicating-data-imported-file.html)

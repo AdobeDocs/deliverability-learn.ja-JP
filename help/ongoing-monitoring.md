@@ -12,12 +12,12 @@ team: TM
 exl-id: 2defe1ae-5148-46f9-aaa7-8034107980ee
 TQID: https://experienceleague.adobe.com/zrkCpEjnQyXA2znBkobiIWDWmw9UbatiRhDxBn6T2D0
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: ea90ebee-5c84-42d9-8b21-006bdabc95a3
     internal-label: Reporting
@@ -38,14 +38,12 @@ topic_v2:
     internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 232
+source-wordcount: '232'
 ht-degree: 41%
-
 ---
-
-# 継続的な監視
+# 継続的なモニタリング
 
 専門家のサポートが必要になる可能性のある問題を特定する方法を以下に示します。
 
@@ -58,16 +56,16 @@ ht-degree: 41%
 
 **Adobe Campaign Classic**
 
-* [配信の監視](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/monitoring-deliveries/about-delivery-monitoring.html?lang=ja)
+* [配信のモニタリング](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/monitoring-deliveries/about-delivery-monitoring.html?lang=ja)
 * [配信レポート](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/reports-on-deliveries/delivery-reports.html?lang=ja)
-* [配信品質の監視](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/deliverability-management/monitoring-deliverability.html?lang=ja)
+* [配信品質のモニタリング](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/deliverability-management/monitoring-deliverability.html?lang=ja)
 
 **Adobe Campaign Standard**
 
-* [配信の監視](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/monitoring-a-delivery.html?lang=ja)
-* [配信の概要](https://experienceleague.adobe.com/docs/campaign-standard/using/reporting/list-of-reports/delivery-summary.html?lang=ja)
-* [配信品質の監視](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/managing-deliverability/monitor-deliverability.html?lang=ja#testing-and-sending)
+* [配信のモニタリング](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/monitoring-a-delivery.html?lang=ja)
+* [配信の概要](https://experienceleague.adobe.com/docs/campaign-standard/using/reporting/list-of-reports/delivery-summary.html)
+* [配信品質のモニタリング](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/managing-deliverability/monitor-deliverability.html?lang=ja#testing-and-sending)
 
 ## その他のリソース
 
-* [このセクション &#x200B;](/help/additional-resources/troubleshooting.md)で、配信品質の問題に対処する方法について説明します。
+* [このセクション ](/help/additional-resources/troubleshooting.md)で、配信品質の問題に対処する方法について説明します。

@@ -8,12 +8,12 @@ team: ACS
 exl-id: 8a78abd3-afba-49a7-a2ae-8b2c75326749
 TQID: https://experienceleague.adobe.com/zM1boPuxPGJbjlSk1ncR7vTvrhe529sv-OCZwNTCHRE
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b3b8a63f-51fc-40f6-a7d2-a31c5d49fb45
     internal-label: Configuration
@@ -34,16 +34,14 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 2374
+source-wordcount: '2377'
 ht-degree: 5%
-
 ---
-
 # SSL 証明書要求プロセス
 
-電子メールの送信用にドメインをAdobeにデリゲートすると（[&#x200B; ドメイン名の設定](/help/additional-resources/ac-domain-name-setup.md)を参照）、Adobeは特定の機能に対して特定のサブドメインを作成して使用します。
+電子メールの送信用にドメインをAdobeにデリゲートすると（[ ドメイン名の設定](/help/additional-resources/ac-domain-name-setup.md)を参照）、Adobeは特定の機能に対して特定のサブドメインを作成して使用します。
 
 例えば、メール送信用に&#x200B;*email.example.com*&#x200B;をAdobeにデリゲートした場合、Adobeは次のようなサブドメインを作成します。
 * *t.email.example.com* - トラッキングリンク用
@@ -56,7 +54,7 @@ ht-degree: 5%
 
 >[!CAUTION]
 >
->SSL証明書をインストールする前に、[このページ &#x200B;](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/renewing-subdomain-certificate.html?lang=ja#installing-ssl-certificate)に記載されている前提条件を確認してください。
+>SSL証明書をインストールする前に、[このページ ](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/renewing-subdomain-certificate.html?lang=ja#installing-ssl-certificate)に記載されている前提条件を確認してください。
 >
 >Adobeは、最大2048 ビットの証明書のみをサポートします。 4096 ビットの証明書はまだサポートされていません。
 
@@ -104,14 +102,14 @@ ht-degree: 5%
 
 CSR （証明書署名要求）ファイルを取得するには、次の手順に従います。
 
-* [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)にアクセスできる場合は、[このページ &#x200B;](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/renewing-subdomain-certificate.html?lang=ja#subdomains-and-certificates)の手順に従って、CSR ファイルを生成し、Campaign コントロールパネルからダウンロードしてください。
+* [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)にアクセスできる場合は、[このページ ](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/renewing-subdomain-certificate.html?lang=ja#subdomains-and-certificates)の手順に従って、CSR ファイルを生成し、Campaign コントロールパネルからダウンロードしてください。
 
 * それ以外の場合は、https://adminconsole.adobe.com/を介してサポートチケットを作成し、必要なサブドメインのCSR ファイルをAdobe カスタマーケアから取得します。
 
 そのベストプラクティスをいくつか紹介します。
 
 * デリゲートされたサブドメインごとに1つのリクエストを発生させます。
-* 複数のサブドメインを単一のCSR リクエストに組み合わせることは可能ですが、同じ環境内でのみ可能です。 例えば、Campaign Classicでは、マーケティングサーバー、[&#x200B; ミッドソーシングサーバー](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/mid-sourcing-server.html?lang=ja)、[実行インスタンス &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/configuring-instances.html?lang=ja#execution-instance)は3つの別々の環境です。
+* 複数のサブドメインを単一のCSR リクエストに組み合わせることは可能ですが、同じ環境内でのみ可能です。 例えば、Campaign Classicでは、マーケティングサーバー、[ ミッドソーシングサーバー](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/mid-sourcing-server.html)、[実行インスタンス ](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/configuring-instances.html#execution-instance)は3つの別々の環境です。
 * SSL証明書を更新するには、新しいCSRを取得する必要があります。 1年以上前の古いCSR ファイルは使用しないでください。
 
 次の情報を提供する必要があります。
@@ -164,10 +162,10 @@ AdobeからCSR ファイルを受け取ったら、次の手順に従います�
 CSR ファイルを指定したら、CSR ファイルを使用して、適切なドメインのSSL証明書を購入して生成する必要があります。
 
 * SSL証明書：
-   * Apache PEM形式である必要があります。
-   * 2048 ビットを超えてはなりません。
-   * 有効なCA （認証機関）による署名が必要です。
-   * CSR ファイルに記載されているすべてのSAN （サブジェクト代替名）を含める必要があります。
+  * Apache PEM形式である必要があります。
+  * 2048 ビットを超えてはなりません。
+  * 有効なCA （認証機関）による署名が必要です。
+  * CSR ファイルに記載されているすべてのSAN （サブジェクト代替名）を含める必要があります。
 * 1つ以上の中間証明書がある場合は、ルート証明書とすべての中間証明書をAdobeに提供する必要があります。
 * 証明書の有効期間は設定できますが、Adobeでは十分な期間（例えば2年）を選択することをお勧めします。
 
@@ -182,13 +180,13 @@ SSL証明書が生成されたら、Adobeに送信する前に検証する必要
 1. 証明書の拡張子が.pemであることを確認します。 そうでない場合は、PEM形式に変換してください。 *OpenSSL*&#x200B;を使用して変換を行うことができます。
 1. 証明書が&#x200B;**&quot;-----BEGIN CERTIFICATE-----&quot;**&#x200B;で始まることを確認してください。
 1. 証明書テキストをhttps://www.sslshopper.com/certificate-decoder.htmlやhttps://www.entrust.net/ssl-technical/csr-viewer.cfmなどのオンラインデコーダーにコピーします。
-または、Linux マシン上で*OpenSSL* コマンドをローカルで使用することもできます。 詳しくは、[この外部ページ &#x200B;](https://www.shellhacks.com/decode-ssl-certificate/)を参照してください。
+または、Linux マシン上で*OpenSSL* コマンドをローカルで使用することもできます。 詳しくは、[この外部ページ ](https://www.shellhacks.com/decode-ssl-certificate/)を参照してください。
 1. Common Name、SAN、Issuer、Validity Periodを含め、証明書が適切に解決されていることを確認します。
-1. SSL証明書の検証が成功した場合は、[このweb サイト &#x200B;](https://www.sslshopper.com/certificate-key-matcher.html)を使用して、証明書がCSRと一致することを確認します。**CSRと証明書が一致するかどうかを確認**&#x200B;を選択し、証明書とCSRを対応するフィールドに入力します。 彼らは一致するべきです。
+1. SSL証明書の検証が成功した場合は、[このweb サイト ](https://www.sslshopper.com/certificate-key-matcher.html)を使用して、証明書がCSRと一致することを確認します。**CSRと証明書が一致するかどうかを確認**&#x200B;を選択し、証明書とCSRを対応するフィールドに入力します。 彼らは一致するべきです。
 
 ### 手順5 - SSL証明書のインストールをリクエストする
 
-* [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)にアクセスできる場合は、[このページ &#x200B;](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/renewing-subdomain-certificate.html?lang=ja#installing-ssl-certificate)の手順に従って、証明書をCampaign コントロールパネルにアップロードしてください。
+* [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)にアクセスできる場合は、[このページ ](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/renewing-subdomain-certificate.html?lang=ja#installing-ssl-certificate)の手順に従って、証明書をCampaign コントロールパネルにアップロードしてください。
 
 * それ以外の場合は、https://adminconsole.adobe.com/を介して別のサポートチケットを作成し、Adobeに証明書のAdobe サーバーへのインストールをリクエストします。
 
@@ -202,11 +200,11 @@ SSL証明書が生成されたら、Adobeに送信する前に検証する必要
 
 SSL証明書がAdobe カスタマーケアによってインストールされ、確認されたら、すべてのURLに対して正常にインストールされていることを確認します。
 
-SSL インストールチケットを閉じる前に、以下のテストを実行します。 また、[このセクション &#x200B;](#update-configuration)で指示されている特定の設定を必ず更新してください。
+SSL インストールチケットを閉じる前に、以下のテストを実行します。 また、[このセクション ](#update-configuration)で指示されている特定の設定を必ず更新してください。
 
 ブラウザーで次のURLに移動します（「subdomain.customer.com」をサブドメインに置き換えます）。
 
-* https://subdomain.customer.com/r/test （[web アプリケーション &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/designing-content/web-applications/about-web-applications.html?lang=ja) サブドメインのみ – メールサブドメインには適用されません）
+* https://subdomain.customer.com/r/test （[web アプリケーション ](https://experienceleague.adobe.com/docs/campaign-classic/using/designing-content/web-applications/about-web-applications.html?lang=ja) サブドメインのみ – メールサブドメインには適用されません）
 * https://t.subdomain.customer.com/r/test
 * https://m.subdomain.customer.com/r/test
 * https://res.subdomain.customer.com/r/test
@@ -227,7 +225,7 @@ SSL証明書が正しくインストールされていない場合は、次の�
 
 * サポートチケットを作成して、証明書の有効期限の少なくとも2週間前に更新された証明書をリクエストします。 CSRの詳細が変更されていない限り、追加のCSRをリクエストする必要はありません。
 
-* [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)へのアクセス権があり、環境がAdobeによってAWS環境でホストされている場合は、Campaign コントロールパネルを使用して、有効期限が切れる前に証明書を更新できます。 詳しくは、[この節](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/monitoring-ssl-certificates.html?lang=ja#monitoring-certificates)を参照してください。
+* [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)へのアクセス権があり、環境がAdobeによってAWS環境でホストされている場合は、Campaign コントロールパネルを使用して、有効期限が切れる前に証明書を更新できます。 詳しくは、[この節](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/monitoring-ssl-certificates.html#monitoring-certificates)を参照してください。
 
 ### 手順8 – 特定の設定を更新する {#update-configuration}
 
@@ -235,7 +233,7 @@ SSL証明書が正しくインストールされていない場合は、次の�
 
 >[!NOTE]
 >
->Campaign Classicの場合、更新するURLは、主に[&#x200B; デプロイメントウィザード &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/initial-configuration/deploying-an-instance.html#deployment-wizard)および[外部アカウント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/external-accounts.html?lang=ja) （トラッキング、ミラーページ、パブリックリソースドメイン）にあります。 Campaign Standardについては、[&#x200B; ブランディング設定](https://experienceleague.adobe.com/docs/campaign-standard/using/administrating/application-settings/branding.html?lang=ja#about-brand-identity)を参照してください。
+>Campaign Classicの場合、更新するURLは、主に[ デプロイメントウィザード ](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/initial-configuration/deploying-an-instance.html#deployment-wizard)および[外部アカウント ](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/external-accounts.html?lang=ja) （トラッキング、ミラーページ、パブリックリソースドメイン）にあります。 Campaign Standardについては、[ ブランディング設定](https://experienceleague.adobe.com/docs/campaign-standard/using/administrating/application-settings/branding.html#about-brand-identity)を参照してください。
 
 設定が更新されると、HTTPではなくHTTPS URLを使用して新しいメールが送信されます。 URLがセキュリティで保護されていることを確認するには、次のテストをすばやく実行できます。
 
@@ -246,8 +244,8 @@ SSL証明書が正しくインストールされていない場合は、次の�
 
 **Campaign Classic**
 
-* [Campaign コントロールパネル: SSL証明書の追加（チュートリアル） &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic-learn/control-panel/subdomains-and-certificates/adding-ssl-certificates.html?lang=ja) - サブドメインを保護するためにSSL証明書を追加する方法を説明します。
+* [Campaign コントロールパネル: SSL証明書の追加（チュートリアル） ](https://experienceleague.adobe.com/docs/campaign-classic-learn/control-panel/subdomains-and-certificates/adding-ssl-certificates.html) - サブドメインを保護するためにSSL証明書を追加する方法を説明します。
 
 **Campaign Standard**
 
-* [Campaign コントロールパネル: SSL証明書の追加（チュートリアル） &#x200B;](https://experienceleague.adobe.com/docs/campaign-standard-learn/control-panel/subdomains-and-certificates/adding-ssl-certificates.html?lang=ja) - サブドメインを保護するためにSSL証明書を追加する方法を説明します。
+* [Campaign コントロールパネル: SSL証明書の追加（チュートリアル） ](https://experienceleague.adobe.com/docs/campaign-standard-learn/control-panel/subdomains-and-certificates/adding-ssl-certificates.html) - サブドメインを保護するためにSSL証明書を追加する方法を説明します。

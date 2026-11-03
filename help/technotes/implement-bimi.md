@@ -8,12 +8,12 @@ jira: KT-14079
 exl-id: 6b911bcc-a531-466a-8bd3-7fa469b96cc7
 TQID: https://experienceleague.adobe.com/dPuoipUKH36RSGUfhzOV1Xhu9qQTLYV4zu6Vw0Be-xY
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b0bb9048-d951-48d8-8232-45cf248a7e27
     internal-label: Forms
@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 1164
+source-wordcount: '1164'
 ht-degree: 0%
-
 ---
-
 # [!DNL Brand Indicators for Message Identification]の実装（BIMI）
 
 [!DNL Brand Indicators for Message Identification] （BIMI）は、参加プラットフォームで承認済みのロゴを送信者のメールの横に表示できるようにする、業界標準です。
@@ -53,7 +51,7 @@ BIMIは、配信品質やレピュテーションを直接向上させるわけ�
 
 ## ではその企業文化とはどのようなものでしょうか？
 
-様々なプロバイダーの実装の例と、どのプロバイダーがロゴを表示するかに関する詳細は、[BIMI グループのページ &#x200B;](https://bimigroup.org/where-is-my-bimi-logo-displayed/){target="_blank"}で確認できます。
+様々なプロバイダーの実装の例と、どのプロバイダーがロゴを表示するかに関する詳細は、[BIMI グループのページ ](https://bimigroup.org/where-is-my-bimi-logo-displayed/){target="_blank"}で確認できます。
 
 ## BIMI グループとは？
 
@@ -96,7 +94,7 @@ DMARCは、[認証](../additional-resources/authentication.md)に失敗した電
 
 ### ブランドロゴの作成 {#create-brand-logo}
 
-ロゴの作成は、要件に従って100%にする必要があります。 常に[BIMI グループのガイドライン &#x200B;](https://bimigroup.org/creating-bimi-svg-logo-files/){target="_blank"}を参照してください。
+ロゴの作成は、要件に従って100%にする必要があります。 常に[BIMI グループのガイドライン ](https://bimigroup.org/creating-bimi-svg-logo-files/){target="_blank"}を参照してください。
 
 コンテンツ配信ネットワーク （CDN）が使用される場合、メールボックスプロバイダーがロゴを取得できないような保護（ボット保護など）を無効にする必要がある場合は、ロゴを安全な場所（HTTPS）に保存する必要があります。
 
@@ -135,7 +133,7 @@ VMCの労力や費用を費やしても、この部分を取り除くことは�
 
 ## ヒントとテクニック
 
-* BIMI Groupは、BIMIの便利な検証ツールを提供しています。 すべての設定が完了しているか、ロゴが準拠しているかどうかを確認する場合は、[このリンク &#x200B;](https://bimigroup.org/bimi-generator/){target="_blank"}に移動します。 後者の場合は、「**[!UICONTROL BIMI]**&#x200B;を生成」をクリックし、正しいロゴ URLを含むプレースホルダードメインを入力します。 インスペクターは、ロゴがコンプライアンスに準拠しているかどうかを確認します。
+* BIMI Groupは、BIMIの便利な検証ツールを提供しています。 すべての設定が完了しているか、ロゴが準拠しているかどうかを確認する場合は、[このリンク ](https://bimigroup.org/bimi-generator/){target="_blank"}に移動します。 後者の場合は、「**[!UICONTROL BIMI]**&#x200B;を生成」をクリックし、正しいロゴ URLを含むプレースホルダードメインを入力します。 インスペクターは、ロゴがコンプライアンスに準拠しているかどうかを確認します。
 
 * VMCなしで安全に始めることができます。BIMI レコードにVMC URLが含まれていない場合は評判に害はありませんが、ロゴは既にYahooで表示できます。
 

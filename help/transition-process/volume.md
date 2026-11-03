@@ -12,12 +12,12 @@ team: ACS
 exl-id: 1bc56061-0c64-4033-b49c-66618916bca6
 TQID: https://experienceleague.adobe.com/piIfp9yQkAa1F1bkO9zM7PcOConZhTrwARo4Y8wtMsQ
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: e64968b2-4ee5-47f9-8cae-0588f184b9eb
     internal-label: Programs
@@ -31,13 +31,11 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 600
+source-wordcount: '600'
 ht-degree: 4%
-
 ---
-
 # ボリューム
 
 電子メールの配信数は、肯定的なレピュテーションを確立する上で重要です。 ISPは、未知の送信者から大量のトラフィックが流入すると警戒します。 膨大な電子メールをすぐに送信するのはリスクが高く、多くの場合、解決が困難なレピュテーションの問題を引き起こします。 レピュテーションの低下だけでなく、バルク指定やブロックの問題に対処することは、多くの時間、コスト、労力を要します。
@@ -54,7 +52,7 @@ ht-degree: 4%
 * **返信電子メールアカウントを監視**。 お客様がnoreply@xyz.comを使用したり、応答しなかったりすることは、悪いエクスペリエンスです。
 * 非アクティブなアドレスは、配信品質に悪影響を与える可能性があります。 **新しいIPではなく、現在のプラットフォーム**&#x200B;で再アクティブ化して再権限を付与します。
 * **ドメイン** – 企業の実際のドメインのサブドメインである送信ドメインを使用します
-   * 例えば、会社のドメインがxyz.comの場合、email.xyz.comはxyzemail.comよりもISPに対する信頼性が高くなります
+  * 例えば、会社のドメインがxyz.comの場合、email.xyz.comはxyzemail.comよりもISPに対する信頼性が高くなります
 * **透明性** – 電子メールドメインの登録の詳細は公開する必要があります。非公開にしないでください。
 
 多くの場合、トランザクションメールは、従来のプロモーションウォーミングアプローチに従っていません。 トランザクションメールはその性質上、ボリュームを制御するのは明らかに困難です。通常、メールのタッチをトリガーするにはユーザーの操作が必要です。 場合によっては、トランザクションメールは正式な計画がなくても送信できます。 それ以外の場合、それぞれのメッセージタイプを時間をかけて送信し、ゆっくりとボリュームを増やす方がよいこともあります。 例えば、次のように送信できます。
@@ -71,8 +69,8 @@ ht-degree: 4%
 * Adobe Campaignで新しいプラットフォームを開始する際の配信品質の管理について詳しくは、[この節](/help/additional-resources/ac-starting-new-platform.md)を参照してください。
 * Adobe Campaign Classicで複数のウェーブを使用して送信する方法については、[この節](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html?lang=ja#sending-using-multiple-waves)を参照してください。
 * サブドメインをAdobe Campaign ClassicまたはStandardに完全にデリゲートする方法については、[この節](/help/additional-resources/ac-domain-name-setup.md)を参照してください。
-* [Campaign コントロールパネル：完全なサブドメインのデリゲーション（チュートリアル） &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html?lang=ja) - *サブドメインをAdobe Campaign Classicに完全にデリゲートする方法を説明します。*
-* [Campaign コントロールパネル：完全なサブドメインのデリゲーション（チュートリアル） &#x200B;](https://experienceleague.adobe.com/docs/campaign-standard-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html?lang=ja) - *サブドメインをAdobe Campaign Standardに完全にデリゲートする方法を説明します。*
+* [Campaign コントロールパネル：完全なサブドメインのデリゲーション（チュートリアル） ](https://experienceleague.adobe.com/docs/campaign-classic-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html) - *サブドメインをAdobe Campaign Classicに完全にデリゲートする方法を説明します。*
+* [Campaign コントロールパネル：完全なサブドメインのデリゲーション（チュートリアル） ](https://experienceleague.adobe.com/docs/campaign-standard-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html) - *サブドメインをAdobe Campaign Standardに完全にデリゲートする方法を説明します。*
 
 ## その他のリソース
 
