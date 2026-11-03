@@ -12,12 +12,12 @@ team: ACS
 exl-id: 5a36b821-bcec-4c4f-ae7e-a697df1bb56d
 TQID: https://experienceleague.adobe.com/n9Vw-9SRtvqrwlohQOu07-u8ZlR5vY7kbexQlMemTk0
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Email marketing
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 962
+source-wordcount: '962'
 ht-degree: 2%
-
 ---
-
 # エンゲージメント
 
 エンゲージメントは、到達率を左右する最も重要な要素です。 ISPは長年にわたり、コンテンツ関連のフィルターから行動モデルに焦点を移し、肯定的および否定的なエンゲージメントアクションに大きく依存してきました。 肯定的なエンゲージメントには、開封数、クリック数、転送数、返信数が含まれます。 一方、否定的なエンゲージメントには、開封せずに削除、無視、登録解除、迷惑メールとしてマークすることなどが含まれます。 顧客から明示的な許可を得ることが、肯定的なメールエンゲージメントの基盤となります。 顧客から許可を得たら、頻度とコンテンツに基づいて顧客の期待を定期的に測定し、対応することで、顧客との関係を強化する必要があります。

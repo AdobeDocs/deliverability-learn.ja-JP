@@ -8,12 +8,12 @@ team: ACS
 exl-id: 8a78abd3-afba-49a7-a2ae-8b2c75326749
 TQID: https://experienceleague.adobe.com/zM1boPuxPGJbjlSk1ncR7vTvrhe529sv-OCZwNTCHRE
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b3b8a63f-51fc-40f6-a7d2-a31c5d49fb45
     internal-label: Configuration
@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 2374
+source-wordcount: '2377'
 ht-degree: 5%
-
 ---
-
 # SSL 証明書要求プロセス
 
 電子メールの送信用にドメインをAdobeにデリゲートすると（[&#x200B; ドメイン名の設定](/help/additional-resources/ac-domain-name-setup.md)を参照）、Adobeは特定の機能に対して特定のサブドメインを作成して使用します。
@@ -164,10 +162,10 @@ AdobeからCSR ファイルを受け取ったら、次の手順に従います�
 CSR ファイルを指定したら、CSR ファイルを使用して、適切なドメインのSSL証明書を購入して生成する必要があります。
 
 * SSL証明書：
-   * Apache PEM形式である必要があります。
-   * 2048 ビットを超えてはなりません。
-   * 有効なCA （認証機関）による署名が必要です。
-   * CSR ファイルに記載されているすべてのSAN （サブジェクト代替名）を含める必要があります。
+  * Apache PEM形式である必要があります。
+  * 2048 ビットを超えてはなりません。
+  * 有効なCA （認証機関）による署名が必要です。
+  * CSR ファイルに記載されているすべてのSAN （サブジェクト代替名）を含める必要があります。
 * 1つ以上の中間証明書がある場合は、ルート証明書とすべての中間証明書をAdobeに提供する必要があります。
 * 証明書の有効期間は設定できますが、Adobeでは十分な期間（例えば2年）を選択することをお勧めします。
 

@@ -8,12 +8,12 @@ team: ACS
 exl-id: 03609139-b39b-4051-bcde-9ac7c5358b87
 TQID: https://experienceleague.adobe.com/zuhBmNWmF8CoCSNofsg3FKCcQFLOFfZmRutB2P1L4-U
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: ea90ebee-5c84-42d9-8b21-006bdabc95a3
     internal-label: Reporting
@@ -32,13 +32,11 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 769
+source-wordcount: '769'
 ht-degree: 42%
-
 ---
-
 # 認証
 
 ## SPF {#spf}
@@ -51,7 +49,7 @@ SPF（Sender Policy Framework）は、メール認証標準で、ドメインの
 
 SPFは、メールで使用されるドメイン名が偽造されていないことを確認できる手法です。 あるドメインからメッセージが受信されると、そのドメインの DNS サーバーに対して問い合わせが実行されます。 その応答は、このドメインからメールを送信する権限がどのサーバーにあるかを記述した短いレコード（SPF レコード）になります。 このレコードを変更する手段がドメインの所有者にしかないと仮定すると、送信者のアドレス（少なくとも「@」の右側の部分）の偽装はこの技術により防止できると考えることができます。
 
-最終的な[RFC 4408仕様](https://www.rfc-editor.org/info/rfc4408)では、メッセージの2つの要素を使用して、送信者と見なされるドメインを決定します。SMTP 「HELO」（または「EHLO」）コマンドで指定されたドメインと、バウンスアドレスでもある「Return-Path」（または「MAIL FROM」）ヘッダーのアドレスで指定されたドメインです。 様々な事項を検討することにより、これらの値の一方のみを考慮に入れることが可能になります。両方のソースで指定されているドメインが必ず同じになるようにすることをお勧めします。
+最終的な[RFC 4408仕様](https://www.rfc-editor.org/info/rfc4408)では、メッセージの2つの要素を使用して、送信者と見なされるドメインを決定します。SMTP 「HELO」（または「EHLO」）コマンドで指定されたドメインと、バウンスアドレスでもある「Return-Path」（または「MAIL FROM」）ヘッダーのアドレスで指定されたドメインです。 様々な事情により、これらの値の一方のみを考慮に入れることが可能になります。両方のソースで指定されているドメインが必ず同じになるようにすることをお勧めします。
 
 SPF の確認により、送信者ドメインの有効性が次のように評価されます。
 
@@ -63,7 +61,7 @@ SPF の確認により、送信者ドメインの有効性が次のように評�
 * **TempError**：一時的なエラーで評価が停止しました。 メッセージは拒否できます。
 * **PermError**：ドメインの SPF レコードが無効です。
 
-DNS サーバーのレベルで作成されたレコードを考慮するのに最大 48 時間かかる可能性があることに注意する必要があります。 この遅延は、受信サーバーの DNS キャッシュの更新頻度によって異なります。
+DNS サーバーのレベルで作成されたレコードが反映されるまでに最大 48 時間かかる可能性があることに注意する必要があります。 この遅延は、受信サーバーの DNS キャッシュの更新頻度によって異なります。
 
 ## DKIM {#dkim}
 
@@ -73,7 +71,7 @@ DKIMは、DomainKeys、Yahoo! およびCisco Identified Internet Mail認証の�
 
 DKIM が **DomainKeys** 認証方式の後継となりました。
 
-DKIM を使用するには、次のように、いくつかの前提条件を満たす必要があります。
+DKIM を使用するには、いくつかの前提条件を満たす必要があります。
 
 * **セキュリティ**：暗号化はDKIMの重要な要素です。 DKIMのセキュリティレベルを確保するために、1024bが推奨される暗号化サイズのベストプラクティスです。 DKIM キーが低い場合、ほとんどのアクセス プロバイダーでは有効とは見なされません。
 * **レピュテーション**：レピュテーションはIPおよび/またはドメインに基づいていますが、不透明なDKIM セレクターも考慮すべき重要な要素です。 セレクターの選択は重要です。誰でも使用できる「デフォルト」のセレクターは使用しないでください。そのため、レピュテーションは低くなります。 **顧客維持／獲得用の通信**&#x200B;と認証には、別のセレクターを実装する必要があります。
